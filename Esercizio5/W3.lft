@@ -1,0 +1,9 @@
+/* comment */
+read[x,y];
+assign 10 to a,b,c;
+print[x,y,*(x,a,b)];
+conditional [
+	option (> x y) do while (> x 0) {assign - x 1 to x; print[x]}
+	option (< x y) do while (> y 0) {assign - y 1 to y; print[y]}
+	]
+	end
